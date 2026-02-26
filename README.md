@@ -35,10 +35,7 @@ From a data science perspective, the project demonstrates:
 
 | Metric | Value |
 |--------|-------|
-| Total patients | 428 |
-| Diabetic | 211 |
-| Non diabetic | 217 |
-| Train test split | 80 20 |
+| Total patients | 428000 |
 
 ### Features Used
 
